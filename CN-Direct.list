@@ -1,5 +1,5 @@
 # NAME: CN-Direct (Atlas)
-# DESC: Loyalsoldier direct list merged with Atlas inline list, generated 2026-12-05
+# DESC: Loyalsoldier direct list merged with Atlas baseline, auto-updated daily
 # FORMAT: Shadowrocket RULE-SET (DOMAIN-SUFFIX lines)
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
